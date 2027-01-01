@@ -32,6 +32,9 @@ function Footer() {
           <p className="mt-1 mb-0 font-mono text-[0.46rem] tracking-[0.08em] text-[rgba(247,244,235,0.68)]">
             SYSTEM ONLINE // THANKS FOR VISITING
           </p>
+          <p className="mt-1 mb-0 font-mono text-[0.42rem] tracking-[0.08em] text-[rgba(247,244,235,0.55)]">
+            Views my own.
+          </p>
         </div>
         <div className="text-center">
           <h3 className={HEADING}>Copyright © {year}</h3>
