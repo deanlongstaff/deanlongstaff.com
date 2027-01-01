@@ -192,7 +192,7 @@ function MyWork() {
             <p className="mx-auto m-0 max-w-[650px] leading-[1.75] text-ink max-md:text-[0.95rem] max-md:leading-[1.55]">
               At the Ministry of Justice, I lead technical strategy for AI, automation and emerging technology. Shared standards, secure-by-default patterns and sensible governance, so the distance from “wouldn’t it be cool if…” to “it’s live, and it’s secure” gets a lot shorter.
             </p>
-            <p className="mx-auto mt-3 mb-0 max-w-[650px] font-mono text-[0.62rem] tracking-[0.06em] text-muted">
+            <p className="mx-auto mt-3 mb-0 max-w-[650px] font-mono text-[0.8rem] tracking-[0.04em] text-ink">
               Views my own.
             </p>
           </div>

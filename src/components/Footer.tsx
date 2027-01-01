@@ -8,6 +8,7 @@
 
 import { AiFillGithub } from "react-icons/ai";
 import { FaLinkedinIn } from "react-icons/fa";
+import { FaXTwitter } from "react-icons/fa6";
 
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 // ----- Shared styles
@@ -32,7 +33,7 @@ function Footer() {
           <p className="mt-1 mb-0 font-mono text-[0.46rem] tracking-[0.08em] text-[rgba(247,244,235,0.68)]">
             SYSTEM ONLINE // THANKS FOR VISITING
           </p>
-          <p className="mt-1 mb-0 font-mono text-[0.42rem] tracking-[0.08em] text-[rgba(247,244,235,0.55)]">
+          <p className="mt-1 mb-0 font-mono text-[0.8rem] tracking-[0.04em] text-cream">
             Views my own.
           </p>
         </div>
@@ -49,6 +50,11 @@ function Footer() {
             <li className="block">
               <a className={SOCIAL_CHIP} href="https://www.linkedin.com/in/deanlongstaff/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
                 <FaLinkedinIn />
+              </a>
+            </li>
+            <li className="block">
+              <a className={SOCIAL_CHIP} href="https://x.com/DeanLongstaff3" target="_blank" rel="noopener noreferrer" aria-label="X">
+                <FaXTwitter />
               </a>
             </li>
           </ul>

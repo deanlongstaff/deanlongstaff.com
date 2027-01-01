@@ -14,4 +14,5 @@ test("shows the AI desk visual and personal-views notes without a departmental l
   render(<App />);
   expect(screen.getByRole("img", { name: /dean at a desk with ai agents/i })).toBeInTheDocument();
   expect(screen.getAllByText("Views my own.").length).toBeGreaterThanOrEqual(2);
+  expect(screen.getByRole("link", { name: "X" })).toHaveAttribute("href", "https://x.com/DeanLongstaff3");
 });
