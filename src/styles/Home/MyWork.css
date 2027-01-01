@@ -1,27 +1,96 @@
 /**
  * DESCRIPTION: Styling for the My Work section (MyWork.tsx) that can't live in Tailwind classes:
- * the skill-pill float keyframes, and the dark-mode MoJ logo invert.
+ * the skill-pill float keyframes, and the small AI desk visual.
  */
 /*------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
 
-/* The source artwork is transparent black. Inverting only the artwork keeps
-   the logo legible against the dark theme while preserving transparent edges.
-   The explicit theme selector also covers the manual toggle, not just the
-   operating-system preference - a compound condition Tailwind's `dark:`
-   variant isn't wired up for in this project (theme is a `data-theme`
-   attribute, not `prefers-color-scheme` alone). */
-.moj-logo {
-  filter: none;
+.ai-desk-visual__svg {
+  overflow: visible;
+  filter: drop-shadow(4px 5px 0 color-mix(in srgb, var(--ink) 16%, transparent));
 }
 
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="dean-light"]) .moj-logo {
-    filter: invert(1);
+.ai-desk-visual__cursor {
+  animation: ai-desk-cursor 1s steps(2, jump-none) infinite;
+}
+
+.ai-desk-visual__dot {
+  animation: ai-desk-dot 1.6s ease-in-out infinite;
+}
+
+.ai-desk-visual__dot--delay {
+  animation-delay: 0.4s;
+}
+
+.ai-desk-visual__dot--late {
+  animation-delay: 0.8s;
+}
+
+.ai-desk-visual__agent--draft {
+  animation: ai-desk-float 5.4s ease-in-out infinite;
+}
+
+.ai-desk-visual__agent--review {
+  animation: ai-desk-float 6.1s ease-in-out infinite;
+  animation-delay: -1.4s;
+}
+
+.ai-desk-visual__agent--ship {
+  animation: ai-desk-float 5.8s ease-in-out infinite;
+  animation-delay: -2.2s;
+}
+
+@keyframes ai-desk-cursor {
+  0%,
+  49% {
+    opacity: 1;
+  }
+
+  50%,
+  100% {
+    opacity: 0;
   }
 }
 
-:root[data-theme="dean-dark"] .moj-logo {
-  filter: invert(1);
+@keyframes ai-desk-dot {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes ai-desk-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-3px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ai-desk-visual__cursor,
+  .ai-desk-visual__dot,
+  .ai-desk-visual__agent--draft,
+  .ai-desk-visual__agent--review,
+  .ai-desk-visual__agent--ship {
+    animation: none;
+  }
+}
+
+:root[data-theme="dean-dark"] .ai-desk-visual__svg {
+  filter: drop-shadow(4px 5px 0 color-mix(in srgb, black 35%, transparent));
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="dean-light"]) .ai-desk-visual__svg {
+    filter: drop-shadow(4px 5px 0 color-mix(in srgb, black 35%, transparent));
+  }
 }
 
 /* Five drift shapes, each nudging a different corner and a different
