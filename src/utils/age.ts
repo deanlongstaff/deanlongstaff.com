@@ -1,11 +1,11 @@
-const BIRTH_DATE = new Date(2001, 7, 8); // 08/08/2001
+// Year and month only. The exact birthday is omitted from source and the
+// shipped bundle. Age ticks over at the start of the birth month.
+const BIRTH_YEAR = 2001;
+const BIRTH_MONTH = 7; // August, 0-indexed
 
 export function getAge(): number {
   const now = new Date();
-  let age = now.getFullYear() - BIRTH_DATE.getFullYear();
-  const hasHadBirthdayThisYear =
-    now.getMonth() > BIRTH_DATE.getMonth() ||
-    (now.getMonth() === BIRTH_DATE.getMonth() && now.getDate() >= BIRTH_DATE.getDate());
-  if (!hasHadBirthdayThisYear) age -= 1;
+  let age = now.getFullYear() - BIRTH_YEAR;
+  if (now.getMonth() < BIRTH_MONTH) age -= 1;
   return age;
 }
