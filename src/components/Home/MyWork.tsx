@@ -30,7 +30,7 @@ import { DiGit, DiMsqlServer } from "react-icons/di";
 import { VscAzure } from "react-icons/vsc";
 import { TbBrandPowershell, TbBrandReactNative } from "react-icons/tb";
 import { PiCodeBold } from "react-icons/pi";
-import mojLogo from "../../assets/images/moj-transparent.png";
+import AiDeskVisual from "./AiDeskVisual";
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 // -- Define the skills to display
 
@@ -186,11 +186,14 @@ function MyWork() {
         </p>
         <div className="relative mx-auto mt-7 grid max-w-7xl grid-cols-1 items-center justify-center justify-items-center gap-8 overflow-hidden rounded-[18px] border-[3px] border-ink bg-[radial-gradient(circle_at_88%_18%,color-mix(in_srgb,var(--secondary-color)_34%,transparent)_0_7rem,transparent_7.2rem),linear-gradient(135deg,var(--surface)_0_58%,color-mix(in_srgb,var(--sun)_19%,var(--surface))_58%_100%)] px-3.5 pt-[72px] pb-[18px] text-center text-ink shadow-[10px_11px_0_color-mix(in_srgb,var(--primary-color)_48%,transparent),0_25px_35px_color-mix(in_srgb,var(--ink)_20%,transparent),inset_0_2px_0_rgba(255,255,255,.85)] rotate-[-.7deg] before:absolute before:inset-x-0 before:top-0 before:h-[35px] before:px-[14px] before:py-[10px] before:text-left before:font-mono before:text-[.52rem] before:tracking-[.07em] before:text-surface before:bg-[linear-gradient(180deg,var(--ink),color-mix(in_srgb,var(--ink)_78%,var(--secondary-color)))] before:border-b-2 before:border-ink before:content-['DAY_JOB.EXE'] md:mt-[55px] md:grid-cols-2 md:rounded-3xl md:p-11 md:pt-[72px] md:text-[1.2em] max-md:pt-[62px] max-md:rotate-0">
           <div className="relative z-[1] w-full">
-            <img src={mojLogo} alt="Ministry of Justice UK" className="moj-logo mx-auto block h-auto w-full max-w-[250px] rounded-[10px] object-contain max-md:mt-8 max-md:mb-2" />
+            <AiDeskVisual />
           </div>
           <div className="relative z-[1] w-full">
             <p className="mx-auto m-0 max-w-[650px] leading-[1.75] text-ink max-md:text-[0.95rem] max-md:leading-[1.55]">
               At the Ministry of Justice, I lead technical strategy for AI, automation and emerging tech, helping teams adopt it safely, at scale, and without a 40-page approval process. Shared standards, secure-by-default patterns and sensible governance, so the distance from “wouldn’t it be cool if…” to “it’s live, and it’s secure” gets a lot shorter.
+            </p>
+            <p className="mx-auto mt-3 mb-0 max-w-[650px] font-mono text-[0.62rem] tracking-[0.06em] text-muted">
+              Views my own.
             </p>
           </div>
         </div>
